@@ -1,0 +1,6 @@
+{
+  "name": "GIRMAIC OMNIBRAIN™",
+  "description": "AI-Powered Business Operations Assistant for SMEs",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
