@@ -9,6 +9,7 @@ import { Navbar } from './components/Navbar';
 import { Sidebar } from './components/Sidebar';
 import { LandingPage } from './components/LandingPage';
 import { AuthModal } from './components/AuthModal';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { DashboardView } from './components/DashboardView';
 import { CustomersView } from './components/CustomersView';
 import { ProductsView } from './components/ProductsView';
@@ -41,6 +42,7 @@ const MainContent: React.FC = () => {
           onClose={() => setIsAuthOpen(false)} 
           initialIsRegister={initialIsRegister} 
         />
+        <OfflineIndicator />
       </>
     );
   }
@@ -67,6 +69,7 @@ const MainContent: React.FC = () => {
           </div>
         </main>
       </div>
+      <OfflineIndicator />
     </div>
   );
 };

@@ -1,5 +1,6 @@
 import React from 'react';
 import { useApp } from '../context/AppContext';
+import { PWAInstallButton } from './PWAInstallButton';
 import { 
   Building2, Globe, Shield, LogOut, User, Bell, Sparkles, ChevronDown 
 } from 'lucide-react';
@@ -43,6 +44,9 @@ export const Navbar: React.FC = () => {
       </div>
 
       <div className="flex items-center space-x-4">
+        {/* PWA Install Button */}
+        <PWAInstallButton />
+
         {/* Currency Selector */}
         <div className="relative">
           <button 
