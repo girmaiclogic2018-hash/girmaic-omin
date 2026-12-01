@@ -49,11 +49,10 @@ async function startServer() {
       const fullPrompt = `${prompt}${contextString}`;
 
       const response = await ai.models.generateContent({
-        model: 'gemini-2.5-flash',
+        model: 'gemini-4-hydrogen',
         contents: fullPrompt,
         config: {
           systemInstruction: fullSystemInstruction,
-          temperature: 0.3,
         }
       });
 
